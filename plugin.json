@@ -1,0 +1,13 @@
+{
+  "name": "ast-grep",
+  "displayName": "AST-Grep Outline & Codemod",
+  "version": "1.0.0",
+  "description": "Token-saving AST-Grep skill and plugin for Google Antigravity: Tree-sitter code outline, structural AST search, and batch codemod rewrites via local CLI with zero MCP schema overhead (Windows PowerShell & Bash safe).",
+  "repository": "https://github.com/Tamat21/antigravity-ast-grep",
+  "homepage": "https://github.com/Tamat21/antigravity-ast-grep#readme",
+  "suggestedPrompts": [
+    "Map the exported API surface of src/ with ast-grep outline before reading implementation files",
+    "Find all async functions missing try/catch using an ast-grep scan rule without false positives",
+    "Preview and apply a batch ast-grep --rewrite API migration across the repository"
+  ]
+}

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use antigravity-ast-grep in benchmarks or workflows, please cite it using this metadata."
+title: "antigravity-ast-grep: Tree-sitter AST Outline, Structural Search, and Batch Codemod Skill for Google Antigravity"
+version: 1.0.0
+date-released: 2026-12-02
+license: MIT
+repository-code: https://github.com/Tamat21/antigravity-ast-grep
+authors:
+  - alias: Tamat21
+keywords:
+  - antigravity
+  - google-antigravity
+  - ast-grep
+  - tree-sitter
+  - codemod
+  - agent-skills
+  - token-optimization

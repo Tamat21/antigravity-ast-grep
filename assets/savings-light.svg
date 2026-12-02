@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 436" width="920" height="436" role="img" aria-label="antigravity-ast-grep 7d savings">
+<rect width="920" height="436" rx="12" fill="#FFFFFF"/>
+<rect x="16" y="16" width="888" height="404" rx="12" fill="#F6F8FA" stroke="#D0D7DE" stroke-width="1"/>
+<text x="36" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1F2328">antigravity-ast-grep — экономия токенов и времени за 7 дней</text>
+<text x="36" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606A">База: 74 сессии · 2 780 ходов · 17 целевых кодовых сессий · 335 чтений и 200 правок кода</text>
+<rect x="36" y="88" width="504" height="290" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+<text x="54" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2328">Экономия кэш-токенов по сценариям</text>
+<rect x="54" y="126" width="10" height="10" rx="2" fill="#0969DA"/>
+<text x="70" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606A">минимум</text>
+<rect x="144" y="126" width="10" height="10" rx="2" fill="#0969DA" fill-opacity="0.35"/>
+<text x="160" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606A">диапазон до максимума (шкала до 15M)</text>
+<text x="54" y="163" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">outline: разведка папок и экспортов</text>
+<text x="522" y="163" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0969DA">−3.5–6.5M (6–11 мин)</text>
+<rect x="54" y="170" width="468" height="12" rx="4" fill="#EAECEF"/>
+<rect x="54" y="170" width="203" height="12" rx="4" fill="#0969DA" fill-opacity="0.35"/>
+<rect x="54" y="170" width="109" height="12" rx="4" fill="#0969DA"/>
+<text x="54" y="207" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">outline: повторы и C++/CUDA/C#</text>
+<text x="522" y="207" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0969DA">−2.5–4.5M (5–9 мин)</text>
+<rect x="54" y="214" width="468" height="12" rx="4" fill="#EAECEF"/>
+<rect x="54" y="214" width="140" height="12" rx="4" fill="#0969DA" fill-opacity="0.35"/>
+<rect x="54" y="214" width="78" height="12" rx="4" fill="#0969DA"/>
+<text x="54" y="251" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">run / --rewrite: AST-поиск и codemod</text>
+<text x="522" y="251" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0969DA">−2.0–4.0M (5–10 мин)</text>
+<rect x="54" y="258" width="468" height="12" rx="4" fill="#EAECEF"/>
+<rect x="54" y="258" width="125" height="12" rx="4" fill="#0969DA" fill-opacity="0.35"/>
+<rect x="54" y="258" width="62" height="12" rx="4" fill="#0969DA"/>
+<text x="54" y="295" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Итого за неделю (17 кодовых сессий)</text>
+<text x="522" y="295" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#1A7F37">−8–15M (16–30 мин)</text>
+<rect x="54" y="302" width="468" height="12" rx="4" fill="#EAECEF"/>
+<rect x="54" y="302" width="468" height="12" rx="4" fill="#1A7F37" fill-opacity="0.35"/>
+<rect x="54" y="302" width="250" height="12" rx="4" fill="#1A7F37"/>
+<text x="54" y="339" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F2328">Цена описания 1 CLI-навыка (vs MCP)</text>
+<text x="522" y="339" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#9A6700">+0.2M (окупаемость 40–70×)</text>
+<rect x="54" y="346" width="468" height="12" rx="4" fill="#EAECEF"/>
+<rect x="54" y="346" width="8" height="12" rx="4" fill="#9A6700"/>
+<rect x="560" y="88" width="324" height="290" rx="10" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1"/>
+<text x="578" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1F2328">Сводка за 7 дней</text>
+<rect x="578" y="130" width="288" height="114" rx="8" fill="#F6F8FA" stroke="#4AC26B" stroke-width="1"/>
+<text x="592" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1A7F37">Чистый плюс (74 основные сессии)</text>
+<text x="592" y="182" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700" fill="#1F2328">−35–60 ходов</text>
+<text x="852" y="182" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" font-weight="700" fill="#1A7F37">16–30 мин</text>
+<text x="592" y="206" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Кэш: −8–15M · Ввод: −1.6–2.8M</text>
+<text x="592" y="226" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606A">Вывод: −120–220k · 0 MCP-схем</text>
+<rect x="578" y="254" width="288" height="110" rx="8" fill="#F6F8FA" stroke="#54AEFF" stroke-width="1"/>
+<text x="592" y="276" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0969DA">На рефакторингах и разведке</text>
+<text x="592" y="304" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" fill="#1F2328">−70–95%</text>
+<text x="852" y="304" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#0969DA">3–12× быстр.</text>
+<text x="592" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606A">Batch --rewrite вместо ручных диффов</text>
+<text x="592" y="348" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1F2328">Tree-sitter AST: TS/Py/Rust/C++/CUDA/C#</text>
+<text x="36" y="402" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#57606A">Скилл и плагин экономии токенов для Google Antigravity · outline + run + scan · Windows PowerShell &amp; Bash</text>
+</svg>

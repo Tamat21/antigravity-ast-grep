@@ -1,0 +1,32 @@
+name: Bug Report
+description: Report unexpected behavior or a broken rule/example in antigravity-ast-grep
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: antigravity
+    attributes:
+      label: Antigravity & ast-grep Version
+      placeholder: e.g. Antigravity Desktop + ast-grep 0.51.3 + PowerShell 7
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce
+      placeholder: Describe the exact steps or command that triggered the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Actual Behavior
+    validations:
+      required: true

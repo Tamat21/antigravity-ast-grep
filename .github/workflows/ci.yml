@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate manifest, rule, and skill
+        run: |
+          python - <<'PY'
+          import json, os, re
+          allowed = {
+              "name", "displayName", "version", "description", "author",
+              "homepage", "repository", "logo", "suggestedPrompts", "disabled",
+          }
+          with open("plugin.json", encoding="utf-8") as fh:
+              pj = json.load(fh)
+          bad = set(pj) - allowed
+          assert not bad, f"Unexpected keys in plugin.json: {bad}"
+          with open("skills/ast-grep/SKILL.md", encoding="utf-8") as fh:
+              skill = fh.read()
+          assert re.match(r"^---\r?\n[\s\S]*?\r?\n---\r?\n", skill), "SKILL.md missing frontmatter"
+          assert re.search(r"^name:\s*ast-grep\s*$", skill, re.M), "Missing skill name"
+          m = re.search(r"\]\((\./references/[^)]+)\)", skill)
+          assert m, "Missing relative reference link in SKILL.md"
+          ref = os.path.join("skills/ast-grep", m.group(1)[2:])
+          assert os.path.isfile(ref), f"Missing reference file: {ref}"
+          with open("rules/AGENTS.md", encoding="utf-8") as fh:
+              rules = fh.read()
+          assert not re.match(r"^---\r?\n", rules), "rules/AGENTS.md must not contain YAML frontmatter"
+          assert os.path.getsize("rules/AGENTS.md") < 24000, "rules/AGENTS.md exceeds 24 KB limit"
+          print("Manifest, rule, and skill validation OK")
+          PY
+      - name: Smoke-test ast-grep CLI (outline, run, scan)
+        run: |
+          npm install -g @ast-grep/cli
+          ast-grep --version
+          echo 'export function greet(name: string) { return name; }' | ast-grep outline -l ts --stdin | grep -q 'greet'
+          echo 'const x = oldApi(1, 2);' | ast-grep run -p 'oldApi($A, $B)' -r 'newApi({ first: $A, second: $B })' -l ts --stdin | grep -q 'newApi({ first: 1, second: 2 })'
+          cat <<'EOF' > /tmp/rule.yml
+          id: async-no-trycatch
+          language: typescript
+          rule:
+            all:
+              - kind: function_declaration
+              - has:
+                  pattern: await $EXPR
+                  stopBy: end
+              - not:
+                  has:
+                    pattern: try { $$$ } catch ($E) { $$$ }
+                    stopBy: end
+          EOF
+          echo 'async function f() { await fetch(); }' | ast-grep scan --rule /tmp/rule.yml --stdin | grep -q 'async-no-trycatch'
+          echo "CLI smoke tests OK"
